@@ -12,6 +12,16 @@ interface State {
 
 
 ```ts
+interface ChatState {
+  /** Sent messages are signed with this name */
+  username: string;
+
+  /** List of messages to display in the chat history */
+  messages: Message[];
+}
+```
+
+```ts
 interface Message {
   /** Message body (main message text) */
   body: string;
@@ -21,16 +31,6 @@ interface Message {
 
   /** The time when the message was sent */
   timestamp: number;
-}
-```
-
-```ts
-interface ChatState {
-  /** Sent messages are signed with this name */
-  username: string;
-
-  /** List of messages to display in the chat history */
-  messages: Message[];
 }
 ```
 
