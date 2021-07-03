@@ -13,10 +13,14 @@ interface State {
 
 ```ts
 interface Message {
+  /** Message body (main message text) */
+  body: string;
+
   /** The name of the message author */
   username: string;
+
+  /** The time when the message was sent */
   timestamp: number;
-  text: string;
 }
 ```
 
@@ -29,6 +33,8 @@ interface ChatState {
   messages: Message[];
 }
 ```
+
+***
 
 ```ts
 interface AppState {
