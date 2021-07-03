@@ -1,5 +1,3 @@
-# Name setting logic
-
 1. On user visit, the app is initially set to be not ready for sending chat messages;
 
     > this is done via Redux state (key `state.app.ready`); the value is a boolean, – `true` if the app is ready, `false` otherwise;
@@ -27,5 +25,6 @@
 1. Show user's name below the message text area;
 
     > see [**Rough sketch of the app outline**](https://github.com/public-chat-team/public-chat/wiki/Rough-sketch-of-the-app-outline) for the location of the name;
-    - the name is clickable; clicking on it opens a dialog box with 
+
+    > the name is clickable; clicking on it opens a dialog box with 
 
