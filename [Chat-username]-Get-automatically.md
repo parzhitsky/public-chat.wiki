@@ -12,7 +12,7 @@
 
     1. Save the name in `localStorage`;
 
-        > Do this even if the name is not empty, to simplify the logic of the algorithm.
+        > Do this even if the user is not new, to simplify the logic of the algorithm.
 
         > The `localStorage` key should be a rarely-changing constant (primitive string), defined somewhere in the client app.
 
