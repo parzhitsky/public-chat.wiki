@@ -12,6 +12,8 @@ The user name is shown below the message text area (see [**[Sketch] Main page**]
 
     > The regexp to validate new name: `/(?:[a-z]\w*[ -]?)+/i`.
 
+    > Valid names cannot be longer than 50 characters (not representable with regexp, should be checked through `string.length`).
+
     1. If the name is invalid:
 
         - set input element's style to "erroneous" (e.g., red borders);
