@@ -1,3 +1,5 @@
+# Client state
+
 ```ts
 interface State {
   /** Chat-related info */
@@ -8,8 +10,7 @@ interface State {
 }
 ```
 
-***
-
+## Chat-related info
 
 ```ts
 interface ChatState {
@@ -34,7 +35,7 @@ interface Message {
 }
 ```
 
-***
+## App-related info
 
 ```ts
 interface AppState {
