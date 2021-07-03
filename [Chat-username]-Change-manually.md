@@ -10,6 +10,8 @@ The user name is shown below the message text area (see [**[Sketch] Main page**]
 
 1. On submit button click, validate the new name;
 
+    > The regexp to validate new name: `/(?:[a-z]\w*[ -]?)+/i`.
+
     1. If the name is invalid:
 
         - set input element's style to "erroneous" (e.g., red borders);
@@ -22,7 +24,8 @@ The user name is shown below the message text area (see [**[Sketch] Main page**]
 
         - set the app to be not ready to send new messages;
 
-            > `state.app.ready` &rarr; `false`
+            > [`state.app.ready`](https://github.com/public-chat-team/public-chat/wiki/Client-state#app-related-info)
+ &rarr; `false`
 
         - save the new name in the app's state;
 
@@ -30,4 +33,5 @@ The user name is shown below the message text area (see [**[Sketch] Main page**]
 
         - set the app to be ready to send new messages;
 
-            > `state.app.ready` &rarr; `true`
+            > [`state.app.ready`](https://github.com/public-chat-team/public-chat/wiki/Client-state#app-related-info)
+ &rarr; `true`
