@@ -1,6 +1,6 @@
 1. On user visit, the app is initially set to be not ready for sending chat messages;
 
-    > This is done via Redux state (e.g., the `state.app.ready` boolean).
+    > See [`state.app.ready`](https://github.com/public-chat-team/public-chat/wiki/Client-state#app-related-info).
 
     > For [MVP](https://github.com/orgs/public-chat-team/projects/1), it is okay to simply prevent sending messages. Later on, however, we might add some visual component to this (e.g., a loader-spinner of some kind).
 
@@ -12,14 +12,14 @@
 
     1. Save the name in `localStorage`;
 
-        > do this even if the name is not empty, to simplify the logic of the algorithm;
+        > Do this even if the name is not empty, to simplify the logic of the algorithm.
 
-        > the `localStorage` key should be a rarely-changing constant (primitive string), defined somewhere in the client app;
+        > The `localStorage` key should be a rarely-changing constant (primitive string), defined somewhere in the client app.
 
     1. Save the name in the client app's global state (i.e., Redux store state);
 
-        > to prevent possible conflicts and clashes, this value should be stored in a user-related Redux substore (i.e., `state.chat.username`); this ensures an ability in the future of using global state for different unrelated information (e.g., `state.chat.username`, `state.chat.messages`, `state.app.ready`, `state.app.error`);
+        > See [`state.chat.username`](https://github.com/public-chat-team/public-chat/wiki/Client-state#chat-related-info).
 
 1. Set the app to be ready;
 
-    > `state.app.ready` &rarr; `true`;
+    > See [`state.app.ready`](https://github.com/public-chat-team/public-chat/wiki/Client-state#app-related-info).
