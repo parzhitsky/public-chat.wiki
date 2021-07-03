@@ -12,7 +12,8 @@ namespace Communication {
     ;
 
   export type Type =
-    | "createMessage"
+    | "messageComposed"
+    | "messageReceived"
     // other types
     ;
 }
@@ -48,12 +49,12 @@ function createCommunication<
 
 # Types of communication
 
-## Create a new message (client, one-way)
+## Message composed (client, one-way)
 
-A communication from client, which says that it has created a new message. 
+A communication from client, which says that it has composed a new message, and wants to distribute it to the other clients.
 
 ```ts
-type CreateMessage = Communication<"client", "createMessage", {
+type MessageComposed = Communication<"client", "messageComposed", {
   /** Message author's name */
   username: string;
 
@@ -65,12 +66,12 @@ type CreateMessage = Communication<"client", "createMessage", {
 }>;
 ```
 
-## New message created (server, one-way)
+## Message received (server, one-way)
 
 A communication from the server, which says that a new message was created by a client (including self).
 
 ```ts
-type NewMessageCreated = Communication<"server", "newMessageCreated", {
+type MessageReceived = Communication<"server", "messageReceived", {
   /** Message author's name */
   username: string;
 
