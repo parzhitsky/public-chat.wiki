@@ -26,7 +26,7 @@ The user name is shown below the message text area (see [**[Sketch] Main page**]
 
         - save the new name in the app's state;
 
-            > Reuse the **Save the name** step from [**Getting user name automatically**](https://github.com/public-chat-team/public-chat/wiki/Getting-user-name-automatically).
+            > Reuse the **Save the name** step from [**[Chat username] Get automatically**](https://github.com/public-chat-team/public-chat/wiki/%5BChat-username%5D-Get-automatically).
 
         - set the app to be ready to send new messages;
 
